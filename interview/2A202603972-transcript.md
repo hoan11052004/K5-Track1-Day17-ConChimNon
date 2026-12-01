@@ -1,7 +1,7 @@
 # Nội dung hội thoại chi tiết (Transcript)
 
 - **Người phỏng vấn:** Chào bạn, team mình đang thực hiện một bài lab và mình muốn phỏng vấn bạn về cách mà bạn chuyển tiền cho người quen gần đây. Mình xin hỏi câu đầu tiên đó là trong một tuần gần nhất thì bạn đã chuyển tiền cho người quen là khi nào và chuyển khoản số tiền là bao nhiêu?
-- **Người được phỏng vấn:** Ờ, mình chuyển hôm qua là có sinh nhật đứa bạn thì mình chuyển nó khoảng **3 lít**.
+- **Người được phỏng vấn:** Ờ, mình chuyển hôm qua là có sinh nhật đứa bạn thì mình chuyển nó khoảng **300**.
 - **Người phỏng vấn:** Ờ thì lúc, khi mà hoàn cảnh bạn chuyển là lúc ấy bạn đang ở ngoài đường hay là đang trong nhà chẳng hạn?
 - **Người được phỏng vấn:** Mình đang **trong nhà**.
 - **Người phỏng vấn:** Lúc ấy có tiện cầm điện thoại không?
