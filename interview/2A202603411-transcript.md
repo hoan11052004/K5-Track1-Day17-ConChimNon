@@ -1,6 +1,5 @@
 # Nội dung hội thoại chi tiết (Transcript)
 
-> Nguồn: file ghi âm `Bản ghi mới 4.m4a` (chưa đưa vào repo).
 > Người phỏng vấn: Nguyễn Việt Hưng (2A202603411).
 > Người được phỏng vấn: sinh viên, mã sinh viên nghe được là **2A202603366**.
 > Người được phỏng vấn đã đồng ý cho ghi âm.
