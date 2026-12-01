@@ -269,5 +269,25 @@ Chúng tôi cần nói chuyện với người đã **trả lại tiền (qua v�
 | Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết của nhóm: ủng hộ / bác bỏ / chưa rõ |
 |---|---|---|---|
 | Thành viên 1 |  |  |  |
-| Thành viên 2 |  |  |  |
+| Nguyễn Quang Thành | 1. "Ờ mình mở app ngân hàng này và mình đăng nhập với vân tay. Ờ tiếp theo là mình quét mã QR và mình nhập số tiền với mã ngân hàng và quét vân tay để xác thực thêm lần nữa. Và xong phần chuyển tiền rồi." <br><br> 2. "Ờ có, nếu mà với người mà mình hay chuyển thì mình sẽ lưu lại số tài khoản của người đó." | 1. Quy trình có khoảng 5 bước (mở app, vân tay, quét QR, nhập số tiền, vân tay xác nhận), nhưng Huy kể lại **trôi chảy, không dừng lại hay than phiền** ở bước nào. QR đã tự điền người nhận, nên phần dễ sai nhất (chọn đúng người) gần như không còn. Bước còn phải làm tay chỉ là **nhập số tiền**. <br><br> 2. Với **người hay chuyển**, Huy đã có sẵn cách rút gọn là lưu số tài khoản. Nghĩa là nhu cầu "chuyển nhanh cho người quen" có thật, nhưng hiện đã được **tính năng có sẵn của app ngân hàng** đáp ứng, không cần nhập lại thông tin. | **Bác bỏ một phần.** Pain A cho rằng nhiều bước khiến người dùng trì hoãn, trả muộn hoặc chuyển nhầm. Huy không cho thấy thao tác là trở ngại: QR và lưu sẵn số tài khoản đã đủ nhanh, và Huy nói chưa từng chuyển nhầm. Lưu ý: tình huống được kể là **thanh toán ở siêu thị**, không phải trả lại tiền cho người quen. Cũng trong buổi này, Huy kể có lần **chuyển trễ vì quên**, gợi ý Pain B (quên khoản nợ) đáng điều tra hơn. |
+| Thành viên 3 |  |  |  |
+
+---
+
+# 5 — Reflection
+
+|  | 1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết? | 2. Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu? | 3. Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì? |
+|---|---|---|---|
+| Thành viên 1 |  |  |  |
+| Nguyễn Quang Thành - 2A202604085 | Thao tác chuyển tiền **không phải pain**: QR và lưu sẵn số tài khoản đã đủ nhanh, Huy chưa từng chuyển nhầm. Điều mới là Huy kể **"mình có xin nhưng mà mình quên"** và **"không hay check lại họ có chuyển hay không"**. Vấn đề nằm ở việc nhớ và theo dõi khoản nợ (Pain B), không nằm ở số bước (Pain A). | **Giúp kể cụ thể:** "Kể lại từ bước bạn thao tác cho đến khi người ta nhận được tiền" giúp Huy kể đủ 5 bước. **Dẫn dắt:** "Chắc số tiền cũng không lớn đúng không?", "Cũng không sai được đúng không?", và tự gợi ý sẵn "lưu biệt danh". **Bỏ lỡ:** không hỏi tiếp khi Huy nói "mình quên" và "không hay check lại", dù đó là tín hiệu mạnh nhất. | **Hỏi ai:** người hay **ứng tiền trước** cho nhóm (đi ăn, đi chơi), không phải người chỉ trả tiền ở siêu thị. **Hỏi gì:** neo story opener vào **lần gần nhất trả lại tiền cho bạn bè**, rồi đào sâu lần quên chuyển: quên bao lâu, ai nhắc, cảm giác thế nào. Bỏ câu hỏi Có/Không và câu tự trả lời giúp. |
+| Thành viên 3 |  |  |  |
+
+---
+
+# 6 — AI Support Log
+
+| Thành viên | AI đã giúp gì? | Điểm nào AI làm sai / hời hợt? | Nhóm đã tự sửa thế nào? |
+|---|---|---|---|
+| Thành viên 1 |  |  |  |
+| Nguyễn Quang Thành - 2A202604085 | Chuyển file ghi âm thành **transcript**. Dựng khung bảng cho mục 4, 5, 6. Gợi ý nháp cho Insight Summary và Reflection từ transcript. | Transcript **nghe sai** vài chỗ ("Trách 1" thay vì "Track 1", mã sinh viên bị cắt). File `notes.md` do AI tạo là **cuộc phỏng vấn giả định** về ghi chú, không phải cuộc phỏng vấn thật. Bản nháp insight ban đầu dễ **kết luận rộng** từ một tình huống thanh toán ở siêu thị. | Đối chiếu lại với file ghi âm. **Không dùng** file notes giả định, chỉ dùng transcript thật. Mỗi insight đều kèm **câu nói nguyên văn** của Huy. Ghi rõ là tình huống ở siêu thị, chỉ "bác bỏ một phần" Pain A, không kết luận "đã validated". |
 | Thành viên 3 |  |  |  |
