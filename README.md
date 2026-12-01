@@ -1,4 +1,20 @@
-# Checkpoint 1 — Problem Hypothesis
+# 1 — Case đã chọn
+
+## Case 3 — Ví điện tử: Chuyển tiền bằng một câu
+
+Trên ví điện tử có ô **"Nói hoặc gõ"**. Người dùng gõ hoặc nói một câu, ví dụ "chuyển 200 nghìn cho Lan tiền cơm hôm qua". AI dùng câu đó, danh bạ và lịch sử chuyển tiền để: 1. Nhận ra người nhận. 2. Điền số tiền và lời nhắn. 3. Hiện màn xác nhận đã điền sẵn. 4. Chuyển tiền khi người dùng xác nhận bằng mã PIN hoặc vân tay.
+
+| Thành phần | Solution đã mô tả |
+|---|---|
+| Trigger | Người dùng gõ hoặc nói một câu lệnh chuyển tiền |
+| Input | Câu lệnh, danh bạ, lịch sử chuyển tiền |
+| AI action | Hiểu câu lệnh, chọn người nhận, điền số tiền |
+| Output | Lệnh chuyển tiền đã điền sẵn |
+| User control | Người dùng xem lại và xác nhận trước khi chuyển |
+
+---
+
+# 2 — Problem Hypothesis
 
 **Lab ngày 17 · Chặng 1 — Đặt giả thuyết (60 phút)**
 **Nhóm:** ConChimNon · **Case đã chọn:** Case 3 — Ví điện tử: Chuyển tiền bằng một câu
@@ -146,3 +162,112 @@
 - [x] Có **hai cách giải thích cạnh tranh** (Pain A: friction thao tác · Pain B: ghi nhớ/theo dõi khoản nợ)
 - [x] Nói rõ **điều gì có thể làm giả thuyết được chọn trở nên sai**
 - [x] Parking lot ≥ 5 hướng, có hướng **không dùng AI**
+
+---
+
+# 3 — Conversation Guide
+
+**Lab ngày 17 · Chặng 2 — Chuẩn bị phỏng vấn (30 phút)**
+**Mục tiêu:** chuyển Evidence Map ở Chặng 1 thành một Conversation Guide ngắn, đủ để tìm bằng chứng về pain mà **không** mời user đánh giá solution.
+
+> Problem Hypothesis đang kiểm tra (từ Chặng 1, Pain A): người dùng ví hay **trì hoãn** việc trả lại các khoản nhỏ cho bạn bè/đồng nghiệp vì quy trình chuyển tiền nhiều bước, dẫn đến **quên trả, trả muộn hoặc chuyển nhầm**.
+> Giả thuyết cạnh tranh (Pain B): vấn đề thật là **không nhớ / không theo dõi được khoản nợ**, không phải thao tác.
+
+---
+
+## 1. Chốt Big 3
+
+| # | Điều cần học | Evidence cần tìm | Điều gì khiến nhóm xem lại giả thuyết? |
+|---|---|---|---|
+| 1 | **Tình huống "trả lại khoản nhỏ cho người quen" có thật và lặp lại thường xuyên không?** | Một sự kiện cụ thể trong 1–2 tuần gần đây (ai trả hộ, bao nhiêu, trả lại qua kênh nào); số lần xảy ra trong tháng | User không nhớ được lần nào gần đây; chỉ xảy ra vài lần/năm; chủ yếu trả bằng tiền mặt hoặc app ngân hàng thay vì ví → sai kênh/sai actor |
+| 2 | **Khi trả muộn hoặc không trả ngay, nguyên nhân là thao tác chuyển tiền hay là quên khoản nợ?** ⚠️ *Câu hỏi "đáng sợ"* | Khoảng thời gian từ lúc nhớ ra đến lúc chuyển; lý do họ tự kể cho việc hoãn ("đang bận, nhiều bước" vs "quên mất"); bước nào tốn thời gian nhất | User chuyển ngay khi nhớ ra, mất < 30 giây, không thấy phiền; lý do trả muộn là **quên** → Pain A yếu đi, chuyển sang Pain B |
+| 3 | **Đã có workaround và hậu quả thực tế nào chưa?** | Workaround đang dùng (chuyển lại từ lịch sử, đặt biệt danh, ghi chú điện thoại, gom cuối tuần trả một thể); từng bị nhắc nợ, ngại ngùng, chuyển nhầm phải gọi CSKH / xin lại tiền | Không có workaround, không có hậu quả nào đáng kể; người nhận cũng không quan tâm trả muộn → chỉ là bất tiện nhỏ, pain không đủ đáng giải |
+
+---
+
+## 2. Conversation Guide
+
+### Tiêu chí tuyển người
+Chúng tôi cần nói chuyện với người đã **trả lại tiền (qua ví điện tử hoặc chuyển khoản) cho bạn bè/đồng nghiệp/người thân một khoản nhỏ mà người đó đã trả hộ hoặc chi chung** trong vòng **14 ngày** gần đây.
+
+*Ưu tiên:* người dùng ví điện tử ít nhất vài lần mỗi tuần; có cả người hay đi ăn/chi chung theo nhóm.
+
+### Recruitment check
+> "Trong 2 tuần vừa rồi, có lần nào bạn phải trả lại tiền cho ai đó vì họ đã trả hộ hoặc mình chia tiền chung không? Bạn trả bằng cách nào?"
+
+*(Chỉ dùng để chọn đúng người — không tính là evidence chính.)*
+
+### Lời mở đầu
+> "Cảm ơn bạn đã dành 15 phút. Nhóm mình đang tìm hiểu cách mọi người xử lý những khoản tiền nhỏ với bạn bè, đồng nghiệp trong cuộc sống hằng ngày — như đi ăn chung, góp tiền, trả hộ nhau. Không có câu trả lời đúng hay sai, bọn mình chỉ muốn nghe bạn kể lại những gì đã thực sự xảy ra. Mình xin phép ghi chú lại nhé?"
+
+*(Không nhắc ví nào, không nhắc AI, không nhắc "chuyển tiền bằng giọng nói", không xin feedback về tính năng.)*
+
+### Story opener
+> "Kể mình nghe về **lần gần nhất** bạn phải trả lại tiền cho một người đã trả hộ bạn hoặc chi chung với bạn? Chuyện đó bắt đầu thế nào?"
+
+### Big 3 Questions
+
+| # | Điều cần học | Câu hỏi sẽ dùng |
+|---|---|---|
+| 1 | Tình huống có thật và lặp lại | "Trước lần đó, lần gần nhất bạn phải trả lại tiền cho ai đó như vậy là khi nào? Trong tháng vừa rồi chuyện này xảy ra khoảng mấy lần? Lần đó bạn trả bằng gì?" |
+| 2 | Nguyên nhân trả muộn: thao tác hay quên ⚠️ | "Từ lúc bạn biết mình cần trả đến lúc bạn thực sự trả là bao lâu? Trong khoảng thời gian đó chuyện gì đã xảy ra? Lúc bắt tay vào trả thì bạn đã làm những bước nào — bước nào mất thời gian nhất?" |
+| 3 | Workaround và hậu quả | "Đã có lần nào bạn trả muộn, quên trả hoặc trả nhầm người/nhầm số tiền chưa? Kể mình nghe lần đó. Sau đó bạn đã làm gì để chuyện đó không lặp lại?" |
+
+### Probe bank — chỉ dùng khi cần đào sâu câu chuyện
+
+| Đào vào | Câu hỏi |
+|---|---|
+| Hành vi | "Lúc đó chuyện gì xảy ra tiếp theo?" · "Bạn đã làm gì?" · "Bạn mở app nào, tìm người nhận bằng cách nào?" |
+| Lý do | "Vì sao bạn chọn cách đó?" · "Vì sao lúc đó bạn chưa trả luôn?" |
+| Khó khăn | "Phần nào khó nhất?" · "Bạn có từng phải hỏi lại số tài khoản hay số tiền không?" |
+| Workaround | "Bạn đã thử cách nào khác chưa?" · "Bạn làm gì để nhớ mình đang nợ ai, bao nhiêu?" |
+| Hậu quả | "Việc đó kéo theo hậu quả gì?" · "Người kia có phải nhắc bạn không? Bạn thấy thế nào khi bị nhắc?" |
+| Lặp lại | "Lần gần nhất trước đó là khi nào?" |
+
+### Ba phản xạ khi data bắt đầu lệch
+
+| User đưa ra | Phản xạ | Cách quay lại evidence |
+|---|---|---|
+| Lời khen ("App giờ tiện lắm", "Ý tưởng hay đấy") | **Deflect** | "Cảm ơn bạn! Quay lại lần bạn trả tiền cho [tên] hôm đó — bạn đã làm những gì?" |
+| Câu chung chung / lời hứa tương lai ("Mình hay trả ngay mà", "Nếu có cái đó chắc mình sẽ dùng") | **Anchor** | "Lần gần nhất chuyện đó xảy ra là khi nào? Hôm đó cụ thể thế nào?" |
+| Ý tưởng / feature request ("Giá mà nói một câu là chuyển được", "Nên có nút nhắc nợ") | **Dig** | "Điều đó giúp bạn làm được gì? Hiện tại bạn đang xử lý chuyện đó ra sao?" |
+
+---
+
+## 3. Tự rà soát và phân công
+
+| Câu hỏi rà soát | Kết quả |
+|---|---|
+| Có câu nào làm lộ solution không? | ✅ Không — không nhắc ví cụ thể, AI, giọng nói hay "chuyển bằng một câu" |
+| Có câu nào hỏi ý kiến hoặc dự đoán tương lai không? | ✅ Không — mọi câu hỏi đều hỏi về chuyện **đã xảy ra** |
+| Story opener đã neo vào "lần gần nhất" chưa? | ✅ Có |
+| Ba câu hỏi chính có nối với ba điều cần học không? | ✅ Có — mỗi câu Big 3 tương ứng một dòng ở mục 1 |
+| Có ít nhất một câu hỏi có thể làm giả thuyết yếu đi không? | ✅ Câu 2 — nếu nguyên nhân là "quên" chứ không phải "nhiều bước", Pain A yếu đi |
+| Interviewee đã đáp ứng tiêu chí tuyển chưa? | ⬜ Kiểm tra bằng recruitment check trước mỗi buổi |
+| Mỗi thành viên đã biết mình sẽ phỏng vấn ai chưa? | ⬜ Điền bảng phân công bên dưới |
+
+### Phân công phỏng vấn
+
+| Thành viên | Interviewee (mô tả ngắn) | Thời gian | File ghi chép |
+|---|---|---|---|
+| Nguyễn Quang Thành (2A202604085) |  |  | `interview/2A202604085-notes.md` |
+| (2A202603972) |  |  | `interview/2A202603972-notes.md` |
+|  |  |  |  |
+
+---
+
+### ✅ CHECKPOINT 2 — Interview-ready
+- [x] Guide bắt đầu từ **một sự kiện gần đây** (story opener neo "lần gần nhất")
+- [x] Ba câu hỏi chính **nối trực tiếp với Big 3**
+- [x] Probe bank đào được **hành vi – workaround – hậu quả**
+- [x] **Không để lộ** solution directive
+
+---
+
+# 4 — Insight Summary
+
+| Thành viên | Người dùng đã nói hoặc làm gì? (nguyên văn) | Nhóm hiểu điều đó nghĩa là gì? | Với giả thuyết của nhóm: ủng hộ / bác bỏ / chưa rõ |
+|---|---|---|---|
+| Thành viên 1 |  |  |  |
+| Thành viên 2 |  |  |  |
+| Thành viên 3 |  |  |  |
